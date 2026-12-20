@@ -6,6 +6,15 @@ Mikki started as a 2027 planner and turned into a voice journal. You tell it wha
 
 ![Mikki](public/og.png)
 
+## See it move
+
+<p align="center">
+  <img src="docs/dots-split.gif" width="300" alt="Tapping a goal opens its steps as dots, and tapping a dot breaks it into smaller dots">
+  &nbsp;&nbsp;
+  <img src="docs/voice.gif" width="300" alt="Saying three things into the mic at once, and Mikki turning them into three dots">
+</p>
+<p align="center"><b>Left:</b> tap a goal and it opens into dots. Tap a dot and it breaks into smaller ones.<br><b>Right:</b> say three things in one breath. Each one becomes its own dot on the goal it belongs to.</p>
+
 ## What it does
 
 - **Your goals become a map of circles.** A short setup asks about your people, your week, how life feels right now and what you want from the year. Every goal becomes a circle, grouped by part of life: health, money, work, family, fun, mind.
@@ -15,6 +24,89 @@ Mikki started as a 2027 planner and turned into a voice journal. You tell it wha
 - **Three mentions grow a new circle.** Keep bringing up something that isn't a goal yet, and after the third time it gets its own circle.
 - **Goal bingo.** A 5 by 5 card of milestones for your year, written from your own goals when the AI is on. Get five in a line.
 - **365 dots.** One dot for every day of the year. Tick one thing and the day lights up.
+- **Wheel of life.** Rate health, money, work, family, fun and mind out of 10. The lower an area, the more often Mikki suggests something from it.
+
+## A tour
+
+Every screen below belongs to Sam, a made-up person, about ten weeks into 2027. The AI's answers in these pictures were written ahead of time for Sam. With your own key, Claude writes them from what you say.
+
+### Setup: talk about your year
+
+![Setup: a step asking what you want from the year, with a mic, a text box and a small map growing on the right](docs/screenshots/setup.png)
+
+Seven short steps: your name, your people, your week, how life feels, your goals, one word for the year and who you're becoming. Talk or type. The little map on the right grows as you go.
+
+![After setup: the year drawn as a map, with a note about what Sam seems to want and one first step](docs/screenshots/your-year.png)
+
+Then Mikki reads all of it, draws your year and gives you one first step you can start right now.
+
+### Home: just talk
+
+![Home: "What's on your mind, Sam?" with a big round mic, a text box and the next small step underneath](docs/screenshots/home.png)
+
+One question, one mic. Tap it and say whatever is on your mind. Underneath is your next small step.
+
+### The map of your year
+
+![The map: the year in the middle, six parts of life around it, each goal a circle with a progress ring and small dots for entries](docs/screenshots/map.png)
+
+The year sits in the middle, with the six parts of life around it and your goals around those. Each ring fills as you make progress. Each small dot is something you said, filed beside the goal it belongs to.
+
+### Every goal opens into dots
+
+<p>
+  <img src="docs/screenshots/goal-dots.png" width="49%" alt="A goal opened into a column of dots, one per step, done steps crossed out">
+  <img src="docs/screenshots/dot-split.png" width="49%" alt="One step tapped open into five smaller steps beside it">
+</p>
+
+Tap a goal and its steps open as a column of dots. Tap any dot and it splits into smaller ones (yellow means "two minutes, no decision needed"), and so on until the next step is easy.
+
+![Goal details: the map zoomed into one goal, with everything said about it listed on the right](docs/screenshots/goal-details.png)
+
+**Details** shows everything you've said about a goal, with buttons to break it into steps, reply, move it or mark it done.
+
+### Today
+
+![Today: a two-minute starter, then the day's list, with the top one highlighted](docs/screenshots/today.png)
+
+Your day in one list: your habits for the day, plus the next step from whatever you've been talking about. Had a rough day? **Shrink it** keeps only the essentials, in their smallest form.
+
+### 365 dots, the wheel of life and goal bingo
+
+![365 dots: 68 of 365 days lit, in a grid by month](docs/screenshots/365-dots.png)
+
+![Wheel of life: a six-sided chart of health, money, work, family, fun and mind, with a slider for each](docs/screenshots/wheel.png)
+
+![Goal bingo: a 5 by 5 card of milestones from Sam's own goals, with the done ones filled in](docs/screenshots/bingo.png)
+
+### And more
+
+<p>
+  <img src="docs/screenshots/12-weeks.png" width="49%" alt="The first 12 weeks: one focus a week">
+  <img src="docs/screenshots/day-page.png" width="49%" alt="A day's page: free writing for one day, with a button to turn it into dots">
+</p>
+<p>
+  <img src="docs/screenshots/journal.png" width="49%" alt="Thoughts and journal: entries that don't belong to a goal">
+  <img src="docs/screenshots/index.png" width="49%" alt="Index: every goal as a list, grouped by part of life, with a percentage">
+</p>
+
+![Share card: "Sam's 2027" as a picture to share, with tabs for the bingo card and the dots](docs/screenshots/share-card.png)
+
+- **The first 12 weeks:** one focus a week, on top of your daily list.
+- **A page for each day:** write freely, then turn it into dots.
+- **Journal:** anything that doesn't belong to a goal lands here.
+- **Index:** every goal as a plain list, if you'd rather not use the map.
+- **Share:** your year, your bingo card or your dots as a picture.
+
+### On a phone
+
+<p>
+  <img src="docs/screenshots/phone-home.png" width="19%" alt="Phone: home with the mic">
+  <img src="docs/screenshots/phone-map.png" width="19%" alt="Phone: the map">
+  <img src="docs/screenshots/phone-dots.png" width="19%" alt="Phone: a dot broken into smaller dots">
+  <img src="docs/screenshots/phone-bingo.png" width="19%" alt="Phone: goal bingo">
+  <img src="docs/screenshots/phone-wheel.png" width="19%" alt="Phone: wheel of life">
+</p>
 
 ## Set it up in five steps
 
@@ -91,6 +183,7 @@ public/
   index.html     the whole planner: one file, no build step
   og.png, icon-192.png, icon-512.png, manifest.webmanifest
 .env.example     copy to .env and add your key
+docs/            the screenshots and clips in this README
 ```
 
 ## License
