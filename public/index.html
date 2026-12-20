@@ -221,7 +221,7 @@ body.bz .hud.tl,body.bz .hud.tr{opacity:0;pointer-events:none}
 /* phones: the home screen keeps its Add button, so a spoken note can be sent without the keyboard */
 @media (max-width:720px){body:not(.brain) .dock .pillb[type=submit]{display:inline-block}}
 /* phones: a long spoken note never pushes the home screen up under the title, and Mikki talks beside himself instead of over the buttons */
-@media (max-width:720px){#home{max-height:calc(92% - 140px)}body:not(.brain) #bub{left:calc(100% + 4px);bottom:6px;max-width:min(230px,calc(100vw - 140px))}}
+@media (max-width:720px){#home{top:60px;bottom:88px;height:fit-content;max-height:calc(100% - 148px);margin:auto 0;transform:translateX(-50%)}body:not(.brain) #bub{left:calc(100% + 4px);bottom:6px;max-width:min(230px,calc(100vw - 140px))}body:not(.brain) #sp{bottom:14px}}
 </style>
 </head>
 <body>
