@@ -218,6 +218,10 @@ body.rv .hint{visibility:hidden}
 body.bz .hud.tl,body.bz .hud.tr{opacity:0;pointer-events:none}
 #zcT:not(:focus){display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 @media (min-width:721px){#zc{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:center;padding:10px 12px 10px 16px}#zc[hidden]{display:none}#zcE,#zcT,#zcI{grid-column:1}#zcB{grid-column:2;grid-row:1/span 3;margin-top:0;flex-wrap:nowrap}#zcT{margin:2px 0 0}}
+/* phones: the home screen keeps its Add button, so a spoken note can be sent without the keyboard */
+@media (max-width:720px){body:not(.brain) .dock .pillb[type=submit]{display:inline-block}}
+/* phones: a long spoken note never pushes the home screen up under the title, and Mikki talks beside himself instead of over the buttons */
+@media (max-width:720px){#home{max-height:calc(92% - 140px)}body:not(.brain) #bub{left:calc(100% + 4px);bottom:6px;max-width:min(230px,calc(100vw - 140px))}}
 </style>
 </head>
 <body>
@@ -587,7 +591,7 @@ addEventListener("resize",size);
 function capPh(){return document.body.classList.contains("brain")?"Type here":"Or type it here"}
 function setBrain(b){document.body.classList.toggle("brain",b);if(!replyTo)$("#cap").placeholder=capPh();(b?document.body:$("#homeBar")).appendChild($("#capForm"));$("#hb").textContent=b?"Home":"Map"}
 var homeRes=null;
-function showHome(on){setBrain(!on);if(on){if(cur)closeP();rHome()}}
+function showHome(on){if(on&&BZ)closeBZ();setBrain(!on);if(on){if(cur)closeP();rHome()}}
 function rHome(){if(document.body.classList.contains("brain"))return;var d=now(),r=S.days[TK]||{t:[]},R=ranked(),top=R[0],h=d.getHours(),ey=$("#hmEy"),T=$("#hmT"),Wy=$("#hmWhy"),B=$("#hmB"),X=$("#hmX"),e,i;X.innerHTML="";
  $("#hmQ").textContent=S.ob.name?"What’s on your mind, "+S.ob.name+"?":"What’s on your mind?";
  if(homeRes){e=homeRes.e;i=e?S.ent.indexOf(e):-1;if(e&&i<0){homeRes=null;return rHome()}
